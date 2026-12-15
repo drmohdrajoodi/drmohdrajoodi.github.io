@@ -1,23 +1,113 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Dr.MohdRajoodi</title>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr.MohdRajoodi | Mohammad Alrajoodi</title>
+<meta name="description" content="Mohammad Alrajoodi, high school mathematics teacher in the UAE and PhD candidate researching mathematical ecology at Universiti Sains Malaysia.">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#faf8f1;color:#142b4a;font:17px/1.55 system-ui}main,header{width:min(1120px,90%);margin:auto}header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:20px}header{padding:24px 0;border-bottom:1px solid #d5d8d5}a{color:inherit;text-decoration:none;font-weight:600}a:hover{text-decoration:underline}nav{font-size:15px}b{font: bold 22px Georgia}b i{display:inline-block;background:#173454;color:white;padding:6px 11px;border-radius:10px;margin-right:9px}.hero,.cards{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center}.hero{padding:60px 0}h1,h2,h3{font:normal  clamp(52px,6.5vw,88px)/1.03 Georgia;letter-spacing:-.05em;margin:18px 0}em{color:#b6441b}small{font:bold 12px system-ui;letter-spacing:2px;text-transform:uppercase}p{max-width:46ch;color:#465870}button,.go{display:inline-block;border:none;border-radius:30px;background:#183756;color:white;padding:14px 23px;font:600 16px system-ui;cursor:pointer}.go{margin-top:12px}button:hover,.go:hover{background:#a83f1b}.plot{background:#102d4b;color:white;border-radius:24px;padding:24px 7%;box-shadow:0 10px 0 #e3dfd2}.plot b{color:#ffb476}svg,input{width:100%;display:block}input{accent-color:#ffad70;cursor:pointer;margin:12px 0}.plot label{font-size:15px}h2{font-size:43px}h3{font-size:32px}.cards{gap:22px;align-items:stretch}article{background:#e2eee7;border-radius:20px;padding:28px}article+article{background:#f8e6d7}section{padding:32px 0;border-top:1px solid #d5d8d5;margin-bottom:35px}details{margin-top:20px}summary{cursor:pointer;font-weight:bold}select{font:inherit;padding:8px;border-radius:8px;max-width:100%}output{display:block;margin-top:12px}#about p{max-width:75ch}
-@media(max-width:740px){.hero,.cards{grid-template-columns:1fr;gap:26px}.hero{padding:28px 0}header{flex-wrap:wrap;gap:12px}nav{width:100%}.plot{padding:18px}.plot b{font-size:19px}}
-h1{font-size:min(6vw,72px)} @media(max-width:740px){h1{font-size:11vw}}</style>
-<header><b><i>∑</i>Dr.MohdRajoodi</b><nav><a href="#lessons">Lessons</a><a href="#practice">Practice</a><a href="#about">About me</a></nav></header>
-<main><div class=hero><div><small>Mathematics &nbsp; / &nbsp; Grades 10 & 11</small><h1>Dr.Mohd<em>Rajoodi</em></h1><p>Move a graph, work through an example, then try a question on your own.</p><a class=go href="#lessons">Choose your grade &nbsp; ↓</a></div>
-<div class=plot><div class=row><small>Graph lab</small><b id=eq></b></div>
-<svg viewBox="0 0 400 258" role=img aria-label="Parabola with a movable vertex"><defs><pattern id=g width="32" height="32" x="8" y="8" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#47627b" fill="none"/></pattern></defs><rect y="8" width="400" height="240" fill="url(#g)"/><path d="M0 136H400M200 8V248" stroke="#b4c7d7"/><g fill="white" font-family="Georgia" font-style="italic"><text x="385" y="128">x</text><text x="210" y="22">y</text></g><g id=curve><path d="M104 -88 Q200 488 296 -88" fill="none" stroke="#ffac70" stroke-width="4"/><circle cx="200" cy="200" r="6" fill="white"/><text id=point y="225" x="200" fill="white" text-anchor="middle"/></g></svg>
-<label for=h>Slide to move the vertex left or right</label><input type=range min=-3 max=3 value=1 id=h><div class=row><span>−3</span><span>0</span><span>3</span></div></div></div>
-<section id=lessons><small>01 &nbsp; / &nbsp; Lessons</small><h2>Choose your grade</h2><div class=cards>
-<article><small>Grade 10</small><h3>Quadratic functions</h3>Find the turning point of a parabola.<details><summary>Worked example</summary><p>For y = (x − 1)² − 2, the squared term is smallest when x = 1. Then y = 0 − 2 = −2. The vertex is (1, −2).</p><p>Move the slider above to 3. The vertex shifts two units right to (3, −2).</p><a href="#q10">Try Grade 10 practice →</a></details></article>
-<article><small>Grade 11</small><h3>Rates of change</h3>Calculate the average speed of a moving object.<details><summary>Worked example</summary><p>A cyclist has travelled 6 km after 1 hour and 26 km after 3 hours. How fast did the cyclist travel on average between those times?</p><p>Divide the distance travelled by the elapsed time. (26 − 6) ÷ (3 − 1) = 20 ÷ 2 = 10 km/h.</p><a href="#q11">Try Grade 11 practice →</a></details></article></div></section>
-<section id=practice><small>02 &nbsp; / &nbsp; Practice</small><h2>Check your understanding</h2><div class=cards id=quiz></div></section>
-<section id=about><h2>About me</h2><p>I’m Mohammad Alrajoodi, a secondary mathematics teacher in the UAE and a PhD candidate at Universiti Sains Malaysia. I study how mathematical models can explain competition between species.</p><p>In my classroom, I like to start with a prediction. What do you think will happen to the graph when you move the slider? Try it, then explain what changed.</p><a href="#">Back to top ↑</a></section></main>
-<script>
-const get=id=>document.getElementById(id),slider=get('h');
-slider.oninput=()=>{let n=+slider.value;get('curve').setAttribute('transform','translate('+32*n+' 0)');get('eq').textContent='y = '+(n?'(x '+(n>0?'−':'+')+' '+Math.abs(n)+')':'x')+'² − 2';get('point').textContent='('+n+', −2)'};slider.oninput();
-function question(grade,title,options,answer,hint,why){
-let box=document.createElement('article');box.id='q'+grade;box.innerHTML='<small>Grade '+grade+'</small><p>'+title+'</p><select aria-label="Grade '+grade+' answer"><option>Choose an answer</option>'+options.map(x=>'<option>'+x+'</option>').join('')+'</select><p><button>Check answer</button></p><output aria-live="polite"></output>';let s=box.querySelector('select'),out=box.querySelector('output');s.onchange=()=>out.textContent='';box.querySelector('button').onclick=()=>out.textContent=!s.selectedIndex?'Choose an answer first.':s.selectedIndex===answer?'Correct! '+why:'Try again. '+hint;get('quiz').append(box)}
-question(10,'Where is the vertex of y = (x + 2)² − 2?',['(2, −2)','(−2, −2)','(−2, 2)'],2,'Which value makes x + 2 equal zero?','At x = −2 the square is zero, so y = −2.');
-question(11,'A cyclist travels 36 km between 2 pm and 5 pm. What is the average speed?',['12 km/h','18 km/h','36 km/h'],1,'How many hours passed between 2 pm and 5 pm?','36 km ÷ 3 h = 12 km/h.');
-</script></html>
+*{box-sizing:border-box}
+:root{--ink:#123e37;--paper:#faf8f0;--accent:#a44825;--line:#ccd1c4}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.7 system-ui,sans-serif}
+.wrap{width:min(1120px,89%);margin:auto}
+header,nav,footer,.brand{display:flex;align-items:center;justify-content:space-between;gap:24px}
+header{padding:24px 0;border-bottom:1px solid var(--line)}
+a{color:inherit;text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;text-underline-offset:6px}
+.brand{gap:11px;font:bold 21px Georgia;letter-spacing:-.6px}
+.brand span{display:grid;place-items:center;width:43px;height:43px;background:var(--ink);color:var(--paper);border-radius:50%;font:20px Georgia;letter-spacing:-2px;padding-right:2px}
+nav,footer{font-size:15px;font-weight:550}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:5%;padding:clamp(42px,5vw,76px) 0}
+h1,h2,h3{font:normal 48px/1.06 Georgia,serif;letter-spacing:-.045em;margin:0}
+h1{font-size:clamp(56px,7.6vw,101px);margin:20px 0 24px}
+h1 em{display:block;color:var(--accent)}
+small{font:700 12px/1.5 system-ui;letter-spacing:2px;text-transform:uppercase;color:var(--accent)}
+p{margin:0;color:#354d47;max-width:62ch}
+p+p{margin-top:16px}
+.hero p{max-width:47ch}
+svg{display:block;width:100%;height:auto}
+section{border-top:1px solid var(--line);padding:64px 0;display:grid;grid-template-columns:35% 1fr;gap:5%}
+h2{margin-top:12px;font-size:clamp(36px,4vw,52px)}
+h3{font-size:clamp(27px,2.6vw,35px);line-height:1.18;margin-bottom:18px;letter-spacing:-.025em}
+.parts{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.parts div{padding:26px;background:#e8ede3;border-radius:12px}
+.parts div+div{background:#f2e7d8}
+.parts p{font-size:16px}
+.parts h3{font-size:25px}
+footer{padding:26px 0;border-top:1px solid var(--line)}
+@media(max-width:820px){header{flex-direction:column;gap:16px}section{display:block;padding:38px 0}h2{margin:5px 0 24px}.hero{grid-template-columns:1fr;gap:32px}.hero svg{width:min(90%,380px);margin:auto}.hero p{max-width:none}h1{font-size:min(14vw,84px)}nav{gap:18px;flex-wrap:wrap;justify-content:center;font-size:14px}body{font-size:17px}}
+@media(max-width:570px){.parts{grid-template-columns:1fr}nav{gap:12px;font-size:13px}footer{font-size:13px}}
+</style>
+</head>
+<body id="top">
+<div class="wrap">
+<header>
+<a href="#top" class="brand"><span aria-hidden="true">MR</span>Dr.MohdRajoodi</a>
+<nav aria-label="Main"><a href="#about">About</a><a href="#research">Research</a><a href="#teaching">Teaching</a><a href="#portfolio">Portfolio</a></nav>
+</header>
+<main>
+<div class="hero" id="about">
+<div>
+<small>Mathematics educator &amp; researcher</small>
+<h1>Mohammad <em>Alrajoodi</em></h1>
+<p>I teach high school mathematics in the United Arab Emirates. I’m also a PhD candidate at Universiti Sains Malaysia, where I study how mathematics can help us understand the natural world.</p>
+</div>
+<svg viewBox="0 0 480 470" aria-hidden="true">
+<defs>
+<clipPath id="arch"><path d="M16 449V230a224 224 0 0 1 448 0v219Z"/></clipPath>
+<g id="sprig" fill="#244f40">
+<path d="M0 0Q-60-116 0-232" stroke="#244f40" stroke-width="4" fill="none"/>
+<path d="M-10-207Q-16-251 26-276Q26-234-10-207M-22-166Q-65-185-59-237Q-18-208-22-166M-24-136Q-22-190 34-201Q17-153-24-136M-26-97Q-86-123-84-176Q-34-153-26-97M-22-68Q-12-130 47-143Q27-94-22-68M-10-28Q-74-48-84-107Q-26-88-10-28"/>
+</g>
+<g id="pages">
+<path d="M240 412L37 367L42 347L240 381Z" fill="#102f2a"/>
+<path d="M240 401L50 356L69 316Q171 312 240 381" fill="#deb579"/>
+<path d="M240 397L60 343M240 390L65 334" stroke="#fff3d7" fill="none" stroke-width="3"/>
+<path d="M240 397Q202 348 57 325L102 260Q189 270 240 326Z" fill="#fff3d7"/>
+<path d="M240 397Q215 332 103 284Q198 308 240 359" fill="#efd8ac"/>
+</g>
+</defs>
+<g clip-path="url(#arch)">
+<path fill="#dce6d9" d="M0 0h480v450H0z"/>
+<circle cx="235" cy="158" r="103" fill="#e68b52"/>
+<path d="M0 261Q129 111 302 250L480 154V460H0" fill="#9caf86"/>
+<path d="M0 207Q110 290 250 229T480 179V460H0" fill="#638673"/>
+<path d="M0 286Q211 205 480 339V460H0" fill="#345f51"/>
+<path d="M0 330Q246 357 480 248V460H0" fill="#163f38"/>
+<use href="#sprig" transform="translate(225 335) rotate(-27) scale(.8)"/>
+<use href="#sprig" transform="translate(269 340) rotate(27) scale(-.97 .97)"/>
+<use href="#sprig" transform="translate(238 352) rotate(4) scale(.72)"/>
+<use href="#pages"/><use href="#pages" transform="translate(480 0) scale(-1 1)"/>
+<path d="M324 351L342 345L347 403L335 396L325 410Z" fill="#c45830"/>
+</g>
+</svg>
+</div>
+<section id="research">
+<div><small>01 / Research</small><h2>Mathematical ecology</h2></div>
+<div>
+<h3>When can two competing species coexist?</h3>
+<p>My research brings together applied mathematics, dynamical systems and ecology. I use differential equations to study how two species compete for limited resources and how harvesting changes their chances of survival.</p>
+<p>I’m particularly interested in the Allee effect, where a population can struggle to grow when its numbers are low. I study how changes in harvesting can push a population past the point where it can recover, and how those thresholds differ between harvesting strategies.</p>
+</div>
+</section>
+<section id="teaching">
+<div><small>02 / Teaching</small><h2>In the classroom</h2></div>
+<div>
+<h3>About 13 years of teaching high school mathematics</h3>
+<p>I’ve taught both the American curriculum and the UAE Ministry of Education (MoE) curriculum. Across both, I encourage students to explain how they reached an answer and to compare different ways of solving the same problem.</p>
+<p>I use visual explanations, guided practice and short checks for understanding to see where students need support and when they’re ready for a greater challenge.</p>
+</div>
+</section>
+<section id="portfolio">
+<div><small>03 / Portfolio</small><h2>Selected work</h2></div>
+<div class="parts">
+<!-- Replace each introductory note with links to reviewed public materials as they become available. -->
+<div><h3>Teaching evidence</h3><p>I’ll share reflections on classroom practice and evidence of professional development here.</p></div>
+<div><h3>Work samples</h3><p>This space will feature selected lesson materials, assessments and research presentations.</p></div>
+</div>
+</section>
+</main>
+<footer><span>Mohammad Alrajoodi</span><a href="#top">Back to top ↑</a></footer>
+</div>
+</body>
+</html>
